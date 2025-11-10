@@ -1,0 +1,25 @@
+[project]
+name = "pharmacist-backend"
+version = "0.1.0"
+description = "FastAPI service for evaluating and refining pharmacist assistant hints."
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi==0.111.0",
+    "uvicorn[standard]==0.29.0",
+    "google-genai==1.46.0",
+    "pydantic-settings==2.5.2",
+    "openai==2.6.1",
+    "SQLAlchemy==2.0.32",
+    "psycopg[binary]==3.2.1",
+    "alembic==1.13.2",
+    "requests==2.32.3",
+    "beautifulsoup4==4.12.3",
+    "ddgs"
+]
+
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app"]
